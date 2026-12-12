@@ -1,31 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset='UTF-8'> 
-    <meta name="viewport" content="width=device-width, initial-scale=1"> 
-    <title>Mood Ring Home</title>
-    <meta name="description" content="Final project for comp 1002">
-    <meta name="robots" content="nofollow, noindex"> 
+    <!--Link to my CSS style sheet -->
     <link rel="stylesheet" href="./styles/styles.css">
+    <!--Link to my JS-->
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
 </head>
-<body>
-    <header>
-        <div>
-            <h1>Mood Ring Shop</h1>
+<body data-page="home">
+    <!--My global header for JS-->
+    <header id="global-header"></header>
+    <main>
+        <!--section to hold all my hero related div's/content-->
+        <section class="hero">
+        <!--div to hold my hero content-->
+        <div class="hero-content">
+            <h1>Get in touch with your inner mood</h1>
+            <!--Link to my products page and acts as a button -->
+            <a href="products.html" class="shop-button">
+                    Explore Our Collection
+            </a>
         </div>
-    <nav>
-        <menu>
-            <li><a href="about.html" target="_blank">About</a></li>
-            <li><a href="products.html" target="_blank">Products</a></li>
-            <li><a href="contact.html" target="_blank">Contact</a></li>
-        </menu>
-    </nav>
-</header>
-    <div>
-        <h2>Get Matched With Your Perfect Jewelry</h2>
-    </div>
+        <!--div to target my hero image-->
+        <div class="hero-image">
+            <img src="IMG/hero.webp" alt="Two Rings">
+        </div>
+        </section>
+    </main>
+    <!--Global footer for JS-->
+    <footer id="global-footer"></footer>
 </body>
-<footer>
-    <p>&copy;2026 Mood Ring. All Rights Reserved.</p>
-</footer>
 </html>

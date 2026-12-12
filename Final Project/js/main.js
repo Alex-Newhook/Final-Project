@@ -1,0 +1,33 @@
+//Finding out what page we're on and storing it in page 
+const page = document.body.dataset.page;
+//Creating the metadata for each page 
+const pageMeta = {
+    home: {
+        title: "Home",
+        description: "Tour our home page.",
+    },
+    about: {
+        title: "About Us",
+        description: "Learn about The Mood Ring Shop.",
+    },
+    shop: {
+        title: "Shop",
+        description: "Explore our collection.",
+    },
+    contact: {
+        title: "Contact",
+        description: "Contact.",
+    },
+    form: {
+        title: "Contact Form",
+        description: "submission Received.",
+    },
+};
+//Gives each page their assigned metadata
+const meta = pageMeta[page];
+//Creating and adding the metadata
+renderHead(createMetadata(meta.title, meta.description));
+//Creates and displays header
+render("#global-header", createHeader(page));
+//Creates and displays footer
+render("#global-footer", createFooter(siteName));
