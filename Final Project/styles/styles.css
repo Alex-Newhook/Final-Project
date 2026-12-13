@@ -1,13 +1,54 @@
 
+/* CSS for home page*/
 h1{
     text-align: center;
     color: #E8BCB9;
     margin: 0;
     padding: 0;
 }
-
-
-header > nav > menu {
+header > nav > menu > li > a {
+    color: #E8BCB9;
+    text-decoration: none;
+    padding: 25px;
+    font-size: 1.5em;
+}   
+body {
+    background-color: #fcebdd67;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+h2{
+    color: #120313;
+    text-align: center;
+}
+main{
+    flex: 1;
+}
+footer > p {
+    color: #120313;
+    font-size: .7em;
+    text-align: center;
+    margin-top: 20px;
+}
+/*CSS for global header*/
+#global-header {
+    background-color: #21183F;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/*logo holds my title*/
+.logo {
+    color: #FCEBDD;
+    font-size: 30px;
+    text-decoration: none;
+}
+#global-header menu {
     list-style: none;
     display: flex;
     margin: 0;
@@ -17,109 +58,148 @@ header > nav > menu {
     justify-content: center;
     margin-top: 9%;
 }
-
-header > nav > menu > li > a {
-    color: #E8BCB9;
-    text-decoration: none;
-    padding: 25px;
-    font-size: 1.5em;
-}   
-
-header {
-    background-color: #000120;
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    height: 125px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-}
-
-body {
-    background-color: #eeeeeb;
-    margin: 0;
-    padding: 0;
-    width: 100%;
-}
-
-h2{
-    color: #120313;
-    text-align: center;
-}
-
-footer > p {
-    color:#120313;
-    font-size: .7em;
-    text-align: center;
-    margin-top: 85%;
-}
-#global-header {
-    background-color: #17164B;
-    padding: 20px 5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    color: #E8B9A0;
-    font-size: 25px;
-    text-decoration: none;
-}
-
-#global-header menu {
-    display: flex;
-    list-style: none;
-}
-
 #global-header menu li {
     margin-left: 25px;
 }
-
 #global-header menu a {
-    color: #FFF1E6;
+    color: #FCEBDD;
     text-decoration: none;
+    font-size: 18px;
 }
+/*CSS for global footer*/
+#global-footer {
+    background-color: #21183F;
+    padding: 20px;
+    text-align: center;
+}
+#global-footer p {
+    color: #FCEBDD;
+    font-size: 16px;
+    margin: 0;
+}
+/*CSS for hero/ hero content*/
 .hero {
-    background-color: #29216B;
-    padding: 60px 5%;
+    background-color: #fcebdd67;
+    padding: 60px;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-
 .hero-content {
-    width: 45%;
+    width: 100%;
 }
-
 .hero-content h1 {
-    color: #FFF1E6;
+    color: #21183fd7;
     font-size: 48px;
     margin-bottom: 20px;
 }
-
 .hero-content p {
-    color: #E8B9A0;
+    color: #21183f97;
     font-size: 18px;
     margin-bottom: 25px;
 }
-
 .hero-image {
-    width: 45%;
+    width: 46%;
+    
 }
-
 .hero-image img {
     width: 100%;
     height: auto;
     border-radius: 20px;
 }
+/*CSS for "Explore Our Collection" button on home page*/
 .shop-button {
     display: inline-block;
     background-color: #E8B9A0;
     color: #17164B;
-    padding: 12px 25px;
+    padding: 12px;
     border-radius: 25px;
     text-decoration: none;
+    margin-left: 30%;
+}
+/*CSS for contact page*/
+.contact-heading {
+    text-align: center;
+    padding: 20px;
+}
+.contact-heading h1 {
+    color: #30245B;
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+.contact-heading p {
+    color: #30245B;
+    font-size: 24px;
+}
+.contact-body {
+    background-color: #7f779690;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+.contact-info {
+    width: 50%;
+}
+.contact-info h2 {
+    color: #30245B;
+    font-size: 36px;
+    text-align: center;
+}
+.contact-info p {
+    color: #30245B;
+    font-size: 20px;
+    text-align: center;
+}
+.contact-image {
+    width: 45%;
+}
+.contact-image img {
+    width: 40%;
+    height: auto;
+    border-radius: 20px;
+}
+.contact-link {
+    display: inline-block;
+    background-color: #21183F;
+    color: #FCEBDD;
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 30px;
+    font-size: 22px;
+    margin-top: 10px;
+    margin-left: 40%;
+}
+/*starting my media querys for responsive design, putting on backburner for now but will come back to*/
+@media screen and (max-width: 768px) {
+    #global-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    #global-header menu {
+        padding: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .hero {
+    flex-direction: column;
+    text-align: center;
+    }
+    .hero-content {
+        width: 100%;
+    }
+    .hero-image {
+        width: 100%;
+    }
+    .shop-button {
+    display: inline-block;
+    background-color: #E8B9A0;
+    color: #17164B;
+    padding: 12px;
+    border-radius: 25px;
+    text-decoration: none;
+}
 }
