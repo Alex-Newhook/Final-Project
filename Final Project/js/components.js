@@ -5,7 +5,7 @@ const navLinks = [
     {label: "Home", href: "home.html", page: "home"},
     {label: "About", href: "about.html", page: "about"},
     {label: "Shop", href: "products.html", page: "products"},
-    {label: "Contact", href: "contact.html", page: "contact"}
+    {label: "Contact", href: "contact.html", page: "contact"},
 ];
 //Makes text safe to sit inside an HTML attribute
 function escapeAttribute(text){

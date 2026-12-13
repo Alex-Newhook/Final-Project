@@ -12,16 +12,29 @@ const pageMeta = {
     },
     shop: {
         title: "Shop",
-        description: "Explore our collection.",
+        description: "Shop our page ",
     },
     contact: {
         title: "Contact",
-        description: "Contact.",
+        description: "Contact us.",
     },
     form: {
         title: "Contact Form",
-        description: "submission Received.",
+        description: "Contact form.",
     },
+    product1: {
+        title: "Classic Ring",
+        description: "Classic mood ring product page."
+    },
+      product2: {
+        title: "Heart Ring",
+        description: "Heart mood ring product page."
+    },
+      product3: {
+        title: "Dinosaur Ring",
+        description: "Dinosaur mood ring product page."
+    }
+    
 };
 //Gives each page their assigned metadata
 const meta = pageMeta[page];
