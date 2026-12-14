@@ -7,11 +7,30 @@
     <script src="js/components.js" defer></script>
     <script src="js/main.js" defer></script>
 </head>
-<body data-page="form">
+<body data-page="product1">
     <!--My global header for JS-->
     <header id="global-header"></header>
     <main>
-
+        <section class="product-details">
+            <!--Using the product-image class on my image to ensure it's styled the same way as the other product pages-->
+            <div class="product-image">
+                <img src="IMG/product-1.webp" alt="Classic mood ring">
+            </div>
+            <!--Using the product-info class on my content to ensure it's styled the same way as the other product pages-->
+            <div class="product-info">
+                <h1>Classic Mood Ring</h1>
+                <h2>$19.99</h2>
+                <p>
+                    A timeless classic that pairs perfectly with any outfit or accessories.
+                </p>
+            </div>
+            <!--Creating my add to cart button and confirmation message (with JS), as well as my re-route back to the shop page-->
+            <div class="product-buttons">
+                <p id="cartMessage"></p>
+                <button type="button" id="addToCart">Add to Cart</button>
+                <a href="products.html">Back to Collection</a>
+            </div>
+        </section>
     </main>
     <!--Global footer for JS-->
     <footer id="global-footer"></footer>

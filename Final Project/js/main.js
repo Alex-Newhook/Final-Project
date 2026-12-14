@@ -26,13 +26,17 @@ const pageMeta = {
         title: "Classic Ring",
         description: "Classic mood ring product page."
     },
-      product2: {
+    product2: {
         title: "Heart Ring",
         description: "Heart mood ring product page."
     },
-      product3: {
+    product3: {
         title: "Dinosaur Ring",
         description: "Dinosaur mood ring product page."
+    },
+    submission: {
+        title: "Submission Received",
+        description: "Submission Received"
     }
     
 };
@@ -44,3 +48,8 @@ renderHead(createMetadata(meta.title, meta.description));
 render("#global-header", createHeader(page));
 //Creates and displays footer
 render("#global-footer", createFooter(siteName));
+//Used an event listener to display a confirmation message when theaAdd to cart button is clicked.
+const element = document.getElementById("addToCart");
+element.addEventListener("click", function() {
+    document.getElementById("cartMessage").innerHTML = "Mood Ring added to cart!";
+});
