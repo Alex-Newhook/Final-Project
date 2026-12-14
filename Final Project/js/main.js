@@ -48,7 +48,7 @@ renderHead(createMetadata(meta.title, meta.description));
 render("#global-header", createHeader(page));
 //Creates and displays footer
 render("#global-footer", createFooter(siteName));
-//Used an event listener to display a confirmation message when theaAdd to cart button is clicked.
+//Used an event listener to display a confirmation message when the Add to cart button is clicked. This acts as my interactive JS to enhance user experience.
 const element = document.getElementById("addToCart");
 element.addEventListener("click", function() {
     document.getElementById("cartMessage").innerHTML = "Mood Ring added to cart!";

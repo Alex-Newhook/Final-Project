@@ -1,5 +1,5 @@
 
-/* CSS for home page*/
+/* CSS styling for all pages*/
 h1{
     text-align: center;
     color: #E8BCB9;
@@ -77,7 +77,7 @@ footer > p {
     align-items: center;
 }
 .hero-content {
-    width: 100%;
+    width: 50%;
 }
 .hero-content h1 {
     color: #21183fd7;
@@ -176,6 +176,13 @@ footer > p {
 .form-heading p {
     color: #30245B;
     font-size: 20px;
+}
+/*Styling the contact form heading*/
+.contact-form h1 {
+    color: #30245B;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
 }
 /*Adding styling to the form*/
 .contact-form {
@@ -301,7 +308,7 @@ footer > p {
     align-items: center;
     gap: 30px;
 }
-/*Styling the product 1 image*/
+/*Styling the product images*/
 .product-image {
     width: 50%;
 }
@@ -356,20 +363,66 @@ footer > p {
     font-size: 18px;
     text-align: center;
 }
-/*starting my media querys for responsive design, putting on backburner for now but will come back to*/
+/*Styling the about page*/
+.about-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+/*Styling the about page info*/
+.about-content {
+    background-color: #D9B8D0;
+    padding: 20px;
+    border-radius: 20px;
+    width: 50%;
+}
+
+.about-content h1 {
+    color: #30245B;
+    font-size: 36px;
+    text-align: center;
+}
+
+.about-content p {
+    color: #30245B;
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: center;
+}
+/*Styling the about page image*/
+.about-image {
+    width: 40%;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+/*starting my media querys for responsive design made it compatable for tablets and mobile for seamless responsive design*/
 @media screen and (max-width: 768px) {
+    /*Adjusting spacing on header, switching row to column*/
     #global-header {
         flex-direction: column;
         gap: 15px;
     }
     #global-header menu {
         padding: 0;
+        margin-top: 0;
         flex-wrap: wrap;
         justify-content: center;
     }
+    #global-header menu li {
+        margin: 10px;
+    }
+    /*Adjusting hero and hero content to stack as well*/
     .hero {
         flex-direction: column;
         text-align: center;
+        padding: 30px;
     }
     .hero-content {
         width: 100%;
@@ -379,5 +432,118 @@ footer > p {
     }
     .shop-button {
         margin: 0;
+    }
+    /*Adjusting contact to switch from row to column*/
+    .contact-body {
+        flex-direction: column;
+    }
+    .contact-info {
+        width: 100%;
+        text-align: center;
+    }
+    .contact-image {
+        width: 100%;
+    }
+    .contact-link {
+        margin-left: 0;
+        text-align: center;
+    }
+    /*Adjusting about content to switch from row to column*/
+    .about-main {
+        flex-direction: column;
+    }
+    .about-content {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .about-image {
+        width: 100%;
+    }
+    /*Adjusting product information and layout to switch from row to column*/
+    .product-collection {
+        flex-direction: column;
+    }
+    .product-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .product-details {
+        flex-direction: column;
+    }
+    .product-image {
+        width: 100%;
+    }
+    .product-info {
+        width: 100%;
+    }
+    .product-buttons {
+        width: 100%;
+    }
+    /*Chnging the sizing on the boxes based on the size of the screen*/
+    .contact-form input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+/*Adding a second media query for even smaller screens*/
+@media screen and (max-width: 480px) {
+    /*Adjusting global header*/
+    #global-header {
+        padding: 15px;
+    }
+    .logo {
+        font-size: 24px;
+        text-align: center;
+    }
+    #global-header menu a {
+        font-size: 16px;
+    }
+    .hero {
+        padding: 20px;
+    }
+    .hero-content h1 { 
+        font-size: 32px;
+    }
+    .hero-content p {
+        font-size: 16px;
+    }
+    /*Adjusting font size for site headings to fit smaller screens*/
+    .contact-heading h1,
+    .form-heading h1,
+    .shop-heading h1 {
+        font-size: 34px;
+    }
+    .about-content h1,
+    .product-info h1 {
+        font-size: 30px;
+    }
+    /*Adjusting paragraphs and h2s*/
+    .contact-body,
+    .about-main,
+    .product-details {
+        padding: 15px;
+        margin: 10px;
+    }
+    .contact-info h2 {
+        font-size: 28px;
+    }
+    .contact-info p,
+    .about-content p,
+    .product-info p {
+        font-size: 16px;
+    }
+    /*Adjusting the spacing for the form and cards*/
+    .product-collection {
+        margin: 10px;
+    }
+    .product-card {
+        padding: 15px;
+    }
+    .contact-form {
+        margin: 10px;
+        padding: 15px;
+    }
+    .submission-info {
+        margin: 10px;
     }
 }
